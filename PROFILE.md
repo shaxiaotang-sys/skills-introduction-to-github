@@ -1,1 +1,1 @@
-Welcome to my Github profise
+Welcome to my GitHub profile!
